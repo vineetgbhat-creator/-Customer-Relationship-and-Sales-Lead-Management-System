@@ -1,0 +1,14 @@
+# backend
+backend/target/
+*.class
+*.log
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+# IDE / secrets
+.idea/
+.vscode/
+*.iml
+.env
+application-local.properties
