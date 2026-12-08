@@ -1,0 +1,11 @@
+body { background: #f4f6fb; }
+.navbar-brand { font-weight: 700; letter-spacing: .3px; }
+.card { border: 0; box-shadow: 0 1px 4px rgba(16, 24, 40, .08); }
+.stat-card .value { font-size: 1.8rem; font-weight: 700; }
+.table thead th { background: #eef2f9; font-weight: 600; white-space: nowrap; }
+.timeline { border-left: 3px solid #cfd8ea; margin-left: .5rem; padding-left: 1rem; }
+.timeline .item { position: relative; margin-bottom: 1rem; }
+.timeline .item::before { content: ''; position: absolute; left: -1.5rem; top: .35rem; width: 12px; height: 12px;
+  border-radius: 50%; background: #0d6efd; }
+.timeline .item.done::before { background: #198754; }
+.timeline .item.overdue::before { background: #dc3545; }
